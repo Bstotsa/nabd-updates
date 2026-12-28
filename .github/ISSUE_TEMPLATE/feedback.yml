@@ -1,0 +1,24 @@
+name: ملاحظة أو مشكلة · Feedback
+description: اكتب لنا مشكلة أو اقتراح · Tell us about a problem or an idea
+body:
+  - type: markdown
+    attributes:
+      value: |
+        كل اللي تكتبه هنا يظهر للكل، فلا تكتب معلومات شخصية.
+        Everything here is public, so leave out personal details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: النوع · Type
+      options: [مشكلة · Problem, اقتراح · Idea, سؤال · Question]
+    validations: { required: true }
+  - type: textarea
+    id: text
+    attributes:
+      label: وش صار؟ · What happened?
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: إصدار نبض · Nabd version
+      description: تلقاه في قسم قطع الجهاز · Shown under My parts
